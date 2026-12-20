@@ -1,4 +1,4 @@
-# Playwright-Automation-Login-and-API-Testing# Playwright Automation – Login and API Testing
+# Playwright-Automation-Login-and-API-Testing
 # Objective
 Automate login functionality and validate API responses using Playwright with JavaScript.
 # 1. UI Automation – Login Test
