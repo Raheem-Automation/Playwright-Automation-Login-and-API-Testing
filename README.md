@@ -90,7 +90,6 @@ test('Verify POST API request', async ({ request }) => {
 
 });
 # Concepts Covered
-
 - Playwright UI Automation
 - API Testing (GET and POST)
 - Assertions using `expect()`
